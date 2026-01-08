@@ -1,0 +1,2 @@
+D:/FlutterProject/talent_audition-/android/app/.cxx/Debug/6g195u5b/x86/CMakeFiles/edit_cache.dir
+D:/FlutterProject/talent_audition-/android/app/.cxx/Debug/6g195u5b/x86/CMakeFiles/rebuild_cache.dir
